@@ -31,3 +31,5 @@ VSCode config: https://www.youtube.com/watch?v=iS25RFups4A
 MCP Host: https://github.com/mark3labs/mcphost
 
 Clients for Ollama: https://github.com/jonigl/mcp-client-for-ollama
+
+Health Vietnam Remote MCP (12 read-only clinical & health tools + 5 SKILL.md skills, zero-auth Streamable HTTP): https://github.com/healthvietnam/healthvietnam.com
